@@ -19,14 +19,30 @@
                     <h1 class="page-title">We are launching <span>soon!</span></h1>
                     <p class="page-subtitle">Subscribe and get notified</p>
                 </div>
-                
-                <form action="#" class="page-form">
+
+                <form action="#" class="page-form" novalidate>
                     <div class="form-page_block">
-                        <input class="form-input" type="text" placeholder="Your email address...">
-                        <p class="error-message error-message-mobile hidden">Please provide a valid email address</p>
+                        <label for="email" class="visually-hidden">Email address</label>
+
+                        <input
+                            id="email"
+                            class="form-input"
+                            type="email"
+                            placeholder="Your email address..."
+                            aria-describedby="email-error"
+                            aria-invalid="false"
+                        >
+
+                        <p id="email-error" class="error-message error-message-mobile">
+                            Please provide a valid email address
+                        </p>
+
                         <button type="submit" class="form-button">Notify Me</button>
                     </div>
-                    <p class="error-message error-message-desktop">Please provide a valid email address</p>
+
+                    <p id="email-error-desktop" class="error-message error-message-desktop hidden">
+                        Please provide a valid email address
+                    </p>
                 </form>
 
                 <div class="page-image_container">
