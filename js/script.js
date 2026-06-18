@@ -22,16 +22,14 @@ function showError() {
     getCurrentError().classList.add("error");
 
     input.setAttribute("aria-invalid", "true");
-    // input.setAttribute("aria-describedby", "email-error");
 }
 
 function hideError() {
     input.classList.remove("error");
     errorDesktop.classList.remove("error");
-    errorMobile.remove("error");
+    errorMobile.classList.remove("error");
 
     input.setAttribute("aria-invalid", "false");
-    // input.removeAttribute("aria-describedby");
 }
 
 form.addEventListener("submit", function (event) {
