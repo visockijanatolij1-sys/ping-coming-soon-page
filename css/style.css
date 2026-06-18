@@ -1,0 +1,239 @@
+.wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 54px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.header-logo {
+  display: block;
+  width: 100px;
+}
+
+.page-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 50px;
+}
+
+.page-title {
+  font-size: 78px;
+  font-weight: 300;
+  color: hsl(0, 0%, 59%);
+}
+
+.page-title span {
+  font-weight: 700;
+  color: #000;
+}
+
+.page-subtitle {
+  font-size: 28px;
+  font-weight: 300;
+}
+
+.page-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  max-width: inherit;
+  width: 100%;
+}
+
+.form-page_block {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.form-input {
+  display: block;
+  width: 64%;
+  height: 58px;
+  border: 2px solid hsl(0, 0%, 59%);
+  border-radius: 24px;
+  padding-left: 34px;
+}
+
+.form-input::placeholder {
+  font-weight: 600;
+  color: hsl(0, 0%, 59%);
+  font-size: 16px;
+}
+
+.hidden {
+  display: none;
+}
+
+.form-button {
+  width: 30%;
+  height: 58px;
+  background-color: hsl(223, 87%, 63%);
+  color: #fff;
+  font-size: 22px;
+  border-radius: 24px;
+  cursor: pointer;
+}
+
+.form-button:hover {
+  transition: all 0.3s ease 0s;
+  background-color: hsla(223, 87%, 63%, 0.856);
+}
+
+.error-message {
+  display: none;
+  align-self: flex-start;
+  padding-left: 45px;
+  padding-top: 15px;
+  color: hsl(354, 100%, 66%);
+  font-style: italic;
+}
+
+.error-message.error {
+  display: block;
+}
+
+.form-input.error {
+  border: 2px solid hsl(354, 100%, 66%);
+}
+
+.page-image_container {
+  margin-top: 60px;
+  width: 100%;
+}
+
+.page-image_container img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  margin-top: 70px;
+}
+
+.social {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.social-link {
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid hsl(0, 0%, 59%);
+  border-radius: 50%;
+  color: hsl(223, 87%, 63%);
+  transition: all 0.3s ease 0s;
+}
+
+.social-link:hover {
+  background-color: hsl(223, 87%, 63%);
+  color: #fff;
+  border: none;
+}
+
+.footer-copy {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  text-align: center;
+  font-weight: 600;
+  color: hsl(0, 0%, 59%);
+}
+
+@media (max-width: 1023.98px) {
+  .page-title {
+    font-size: 56px;
+  }
+}
+@media (max-width: 767.98px) {
+  .page {
+    gap: 30px;
+  }
+  .page-title {
+    font-size: 36px;
+  }
+  .page-subtitle {
+    font-size: 20px;
+  }
+}
+@media (max-width: 424.98px) {
+  .page {
+    gap: 20px;
+  }
+  .form-page_block {
+    flex-direction: column;
+  }
+  .page-title {
+    font-size: 26px;
+  }
+  .page-subtitle {
+    font-size: 16px;
+  }
+  .form-input {
+    width: 100%;
+  }
+  .form-input::placeholder {
+    font-size: 14px;
+  }
+  .form-button {
+    width: 100%;
+    font-size: 16px;
+  }
+  .page-image_container {
+    margin-top: 50px;
+  }
+  .footer-copy {
+    font-size: 14px;
+  }
+}
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/*# sourceMappingURL=style.css.map */
